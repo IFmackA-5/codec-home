@@ -1,5 +1,4 @@
-Wolf_Love index.html # codec-home
-My Homepage 
+
 
 
 🧱 index.html — Ministry Homepage
