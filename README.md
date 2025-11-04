@@ -1,8 +1,6 @@
 Wolf_Love index.html # codec-home
 My Homepage 
-Here’s your full homepage code, James — clean, ready to paste into index.html inside your repository:
 
----
 
 🧱 index.html — Ministry Homepage
 
